@@ -1,0 +1,71 @@
+/* Brand tokens. #095876 is the wordmark color from the logo file; it carries small text and
+   buttons in light mode because #0B8FAC on white is only 3.8:1. */
+:root {
+  --teal: #0B8FAC;
+  --sea: #7BC1B7;
+  --mint: #D2EBE7;
+  --slate: #444444;
+  --deep: #0B2A36;
+  --deep-2: #114655;
+
+  --font: Poppins, Tajawal, "Segoe UI", Tahoma, sans-serif;
+  --r-lg: 24px;
+  --r-md: 14px;
+  --r-sm: 10px;
+  --gap: clamp(16px, 2vw, 24px);
+
+  color-scheme: light;
+  --bg: #DDDDDD;
+  --surface: #FFFFFF;
+  --sunken: #EEF6F5;
+  --hero: #D2EBE7;
+  --hero-arc: #0B8FAC;
+  --band: #FFFFFF;
+  --strong: #0B2A36;
+  --text: #444444;
+  --accent: #095876;
+  --line: #0B8FAC;
+  --rule: #C4CFCF;
+  --field: #767F80;
+  --btn: #095876;
+  --btn-hover: #0B2A36;
+  --on-btn: #FFFFFF;
+  --danger: #A3261C;
+  --logo-mark: #0B8FAC;
+  --logo-word: #095876;
+}
+:root[data-mode="dark"] {
+  color-scheme: dark;
+  --bg: #333333;
+  --surface: #12333F;
+  --sunken: #0B2A36;
+  --hero: #0B2A36;
+  --hero-arc: #7BC1B7;
+  --band: #0B2A36;
+  --strong: #FFFFFF;
+  --text: #D2EBE7;
+  --accent: #7BC1B7;
+  --line: #7BC1B7;
+  --rule: #2F5562;
+  --field: #7FA3A8;
+  --btn: #7BC1B7;
+  --btn-hover: #D2EBE7;
+  --on-btn: #0B2A36;
+  --danger: #FFB4A8;
+  --logo-mark: #66EBDD;
+  --logo-word: #FFFFFF;
+}
+/* Areas that stay deep teal in both themes */
+.on-deep {
+  --strong: #FFFFFF;
+  --text: #D2EBE7;
+  --accent: #7BC1B7;
+  --line: #7BC1B7;
+  --rule: #2F5562;
+  --btn: #7BC1B7;
+  --btn-hover: #D2EBE7;
+  --on-btn: #0B2A36;
+  --logo-mark: #66EBDD;
+  --logo-word: #FFFFFF;
+  color: var(--text);
+}

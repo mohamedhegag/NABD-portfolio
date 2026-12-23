@@ -1,0 +1,38 @@
+/* Pre-release interface mockups. Everything is sized in em from the container width,
+   so the same markup serves the thumbnail and the enlarged view. */
+.mock { container-type: inline-size; width: 100%; height: 100%; aspect-ratio: 16 / 10; background: #F4FAFA; color: #444; text-align: start; }
+.mock > div { height: 100%; font-size: 2.05cqi; line-height: 1.4; }
+.mock b { color: #0B2A36; font-weight: 600; }
+.mock svg { display: block; }
+
+.dash { display: grid; grid-template-columns: 22% 1fr; }
+.dash aside { display: flex; flex-direction: column; gap: .5em; padding: 1.8em 1.2em; background: #095876; color: #D2EBE7; --logo-mark: #fff; --logo-word: #fff; }
+.dash aside svg { width: 78%; aspect-ratio: 207 / 66; margin-bottom: 1.2em; }
+.dash aside span { padding: .5em .9em; border-radius: .6em; }
+.dash aside span:nth-of-type(1) { background: #0B2A36; color: #fff; }
+.dash main { display: grid; grid-template-rows: auto auto 1fr; gap: 1.3em; padding: 2em; }
+.dash h4 { margin: 0; color: #0B2A36; font-size: 1.6em; font-weight: 600; line-height: 1.2; }
+.kpi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1em; }
+.kpi div, .pane { padding: 1em 1.2em; border-radius: .9em; background: #fff; }
+.kpi b { display: block; font-size: 2.1em; line-height: 1.25; }
+.lower { display: grid; grid-template-columns: 1.6fr 1fr; gap: 1em; }
+.pane { display: flex; flex-direction: column; gap: .7em; }
+.hours { display: flex; flex: 1; align-items: end; gap: .9em; }
+.hours span { display: flex; flex: 1; flex-direction: column; justify-content: end; height: 100%; text-align: center; font-size: .9em; }
+.hours span::before { content: ""; height: var(--h); margin-bottom: .3em; border-radius: .4em .4em 0 0; background: #7BC1B7; }
+.hours .now::before { background: #0B8FAC; }
+.pane p { padding: .55em .8em; border-radius: .6em; background: #EEF6F5; }
+
+.board { display: grid; place-content: center; justify-items: center; background: linear-gradient(150deg, #08718A, #095876); color: #fff; font-size: 4cqi !important; text-align: center; --logo-mark: #fff; --logo-word: #fff; }
+.board svg { width: 7em; aspect-ratio: 207 / 66; }
+.board strong { font-size: 4.8em; font-weight: 600; line-height: 1.15; }
+.board em { margin-top: .8em; padding: .3em 1.2em; border-radius: 9em; background: #fff; color: #095876; font-style: normal; font-weight: 500; }
+
+.review { display: grid; grid-template-rows: auto 1fr auto; gap: 1em; padding: 1.6em; font-size: 3.5cqi !important; }
+.review > b { font-size: 1.2em; }
+.review dl { display: grid; align-content: center; gap: .5em; }
+.review dl div { display: flex; justify-content: space-between; gap: 1em; padding: .6em 1em; border-radius: .7em; background: #fff; }
+.review dd { color: #0B2A36; font-weight: 600; }
+.review p { display: flex; gap: .7em; }
+.review p span { padding: .4em 1.6em; border: .1em solid #095876; border-radius: 9em; color: #095876; font-weight: 500; }
+.review p span:first-child { background: #095876; color: #fff; }
